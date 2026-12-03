@@ -1,0 +1,407 @@
+/* Comparto los estilos generales de Inicio */
+@import url("style.css");
+
+/* INTRODUCCIÓN DE LA CARTA */
+.carta-intro {
+
+    .intro-fila > p {
+        font-size: clamp(1rem, 1.2vw, 1.3rem);
+    }
+}
+
+.introduccion-carta {
+    max-width: 1200px;
+    font-size: clamp(1rem, 1.2vw, 1.3rem);
+    margin-bottom: 3rem;
+}
+
+/* ESPECIALES DE DRAGON BALL */
+.especiales {
+
+    .especiales-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+    }
+
+    .especial {
+        background-color: var(--crema-cabecera);
+        border: 1px solid var(--dorado);
+        border-radius: 6px;
+        overflow: hidden;
+
+        > img {
+            width: 100%;
+            height: auto; /* Muestro completos los tres platos especiales */
+        }
+
+        .especial-contenido {
+            padding: 1.5rem;
+        }
+
+        .nombre-precio {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+
+            h3 {
+                font-size: clamp(2rem, 3vw, 2.8rem);
+                margin: 0 0 1rem;
+                line-height: .95;
+            }
+
+            span {
+                margin-top: .75rem;
+                font-size: 1.1rem;
+                font-weight: 600;
+                color: var(--rojo);
+                white-space: nowrap;
+            }
+        }
+    }
+}
+
+/* CUATRO PLATOS PRINCIPALES */
+.platos-firma {
+
+    .firma-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 3rem 2rem;
+        margin-top: 3rem;
+
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        h3 {
+            margin: 1.5rem 0 .8rem;
+        }
+    }
+}
+
+/* Comparto el estilo de los avisos de alérgenos */
+.alergenos-plato {
+    color: var(--rojo);
+    font-size: .85rem;
+    font-weight: 500;
+}
+
+/* MENÚS DEGUSTACIÓN */
+.degustaciones {
+
+    .degustaciones-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
+    }
+
+    .degustacion {
+        display: flex;
+        flex-direction: column;
+        padding: clamp(2rem, 3vw, 3rem);
+        border: 1px solid var(--dorado);
+        border-radius: 6px;
+
+        h3 {
+            font-size: clamp(3rem, 4vw, 4.5rem);
+            margin: 1rem 0;
+        }
+
+        &.esencia {
+            background-color: var(--crema-cabecera);
+            color: var(--texto);
+        }
+
+        &.gran-omakase {
+            background-color: var(--marron);
+            color: var(--crema);
+
+            .etiqueta {
+                color: var(--dorado);
+            }
+
+            /* Cambio el botón a beige al pasar el ratón */
+            .boton.boton-rojo:hover {
+                background-color: var(--crema);
+                color: var(--marron);
+            }
+        }
+    }
+    
+
+    .lista-pases {
+        flex: 1;
+        margin: 2rem 0 2.5rem;
+        padding: 1.5rem 0 0 1.5rem;
+        border-top: 1px solid var(--dorado);
+
+        li {
+            margin-bottom: .9rem;
+            padding: 0;
+            line-height: 1.6;
+            border-bottom: none;
+        }
+    }
+
+    .degustacion-final {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--dorado);
+
+        strong {
+            display: block;
+            font-family: 'Inter', sans-serif;
+            font-size: clamp(2.2rem, 2.8vw, 2.8rem);
+            font-weight: 600;
+            letter-spacing: -.03em;
+        }
+
+        small {
+            display: block;
+            margin-top: .5rem;
+            font-size: .7rem;
+        }
+    }
+
+    .aviso-menu {
+        margin-top: 2rem;
+        font-size: .9rem;
+    }
+}
+
+/* EXPERIENCIA DEL MENÚ DEGUSTACIÓN */
+.experiencia-menu {
+
+    p:not(.etiqueta) {
+        max-width: 1400px;
+        font-size: clamp(1rem, 1.2vw, 1.25rem);
+    }
+}
+
+/* DESCRIPCIÓN DETALLADA DE LOS PLATOS */
+.detalle-platos {
+
+    .plato-detalle {
+        display: grid;
+
+        /* Dejo más espacio al texto que a la fotografía */
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+        align-items: center;
+        gap: clamp(2rem, 4vw, 5rem);
+
+        padding: 2rem;
+        margin-top: 2.5rem;
+        background-color: var(--crema-cabecera);
+        border: 1px solid var(--dorado);
+        border-radius: 6px;
+
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        h3 {
+            font-size: clamp(3rem, 4vw, 4rem);
+            margin: 1rem 0;
+        }
+
+        p {
+            font-size: 1rem;
+        }
+
+        .alergenos-plato {
+            font-size: .8rem;
+            margin-top: 2rem;
+        }
+    }
+}
+
+/* COMPARACIÓN DE LOS MENÚS */
+.cena-completa {
+
+    .comparacion-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: clamp(2rem, 4vw, 5rem);
+        margin-top: 3rem;
+
+        article {
+            padding-top: 2rem;
+            border-top: 1px solid var(--dorado);
+        }
+    }
+}
+
+/* ALERGIAS E INGREDIENTES */
+.alergias {
+
+    p:not(.etiqueta) {
+        max-width: 1400px;
+        font-size: clamp(1rem, 1.2vw, 1.25rem);
+    }
+}
+
+/* PLATOS ADICIONALES */
+.mas-platos {
+
+    /* Organizo las seis tarjetas en dos columnas */
+    .mas-platos-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
+    }
+
+    .plato-extra {
+        display: flex;
+        flex-direction: column;
+        padding: 2rem;
+
+        background-color: var(--crema-cabecera);
+        border: 1px solid var(--dorado);
+        border-radius: 6px;
+
+        /* Alineo el número, el nombre y la categoría */
+        .plato-extra-cabecera {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 3fr) minmax(0, 1fr); /*reservo el mismo ancho a ambos lados para centrar el nombre del plato*/ 
+            align-items: center;
+            gap: .5rem;
+            margin-bottom: 2rem;
+
+            span {
+                font-size: .9rem;
+                color: var(--rojo);
+            }
+
+            h3 {
+                margin: 0;
+                font-size: clamp(1.8rem, 2.3vw, 2.8rem);
+                line-height: 1.05;
+                text-align: center;
+            }
+
+            .etiqueta {
+                margin: 0;
+                font-size: .65rem;
+                text-align: right;
+            }
+        }
+
+        /* Reparto el espacio entre fotografía e información */
+        .plato-extra-interior {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            align-items: start;
+            gap: clamp(1rem, 2vw, 2rem);
+            padding-bottom: 2rem;
+            flex: 1;
+
+            img {
+                width: 100%;
+                aspect-ratio: 4 / 5;
+                object-fit: cover; /* relleno el espacio de la foto sin deformar la imagen*/
+                object-position: center;
+                border-radius: 4px;
+            }
+
+            /* Reparto las descripciones a la derecha */
+            .plato-extra-texto {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                align-self: stretch;
+                gap: 1rem;
+
+                p {
+                    margin: 0;
+                    font-size: clamp(.85rem, 1vw, 1rem);
+                    line-height: 1.6;
+                }
+            }
+        }
+
+        /* Dejo los alérgenos al final de todas las tarjetas */
+        .alergenos-plato {
+            margin: auto 0 0;
+            padding-top: 1rem;
+            border-top: 1px solid var(--dorado);
+            font-size: .8rem;
+        }
+    }
+}
+
+/* PANTALLAS MEDIANAS */
+@media (max-width: 1200px) {
+
+    /* Muestro una tarjeta por fila para evitar textos estrechos */
+    .mas-platos .mas-platos-cuadricula {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* TABLETS */
+@media (max-width: 1000px) {
+
+    .especiales .especiales-cuadricula {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .degustaciones .degustaciones-cuadricula,
+    .detalle-platos .plato-detalle {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+
+
+/* MÓVILES */
+@media (max-width: 650px) {
+
+    .especiales .especiales-cuadricula,
+    .platos-firma .firma-cuadricula,
+    .degustaciones .degustaciones-cuadricula,
+    .cena-completa .comparacion-cuadricula {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .degustaciones .degustacion-final {
+        flex-wrap: wrap;
+    }
+
+    .detalle-platos .plato-detalle {
+        padding: 1.5rem;
+    }
+
+    .mas-platos .plato-extra {
+        padding: 1.5rem;
+
+        .plato-extra-cabecera {
+            grid-template-columns: 2rem minmax(0, 1fr) 2rem;
+
+            .etiqueta {
+                grid-column: 1 / -1;
+                text-align: center;
+            }
+        }   
+
+        /* En móvil apilo los elementos para que el texto se lea */
+        .plato-extra-interior {
+            grid-template-columns: minmax(0, 1fr);
+
+            img {
+                aspect-ratio: 4 / 3;
+            }
+        }
+    }
+
+}

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BallDragon | Japanese Fine Dining</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <script src="../menu.js" defer></script>
+</head>
+<body>
+
+    <!-- CABECERA -->
+    <header class="cabecera">
+        <div class="contenedor cabecera-interior">
+
+            <!-- Logotipo del restaurante -->
+            <a href="index.html" class="marca">
+                <img src="../imagenes/comunes/bola-logo.png" alt="" class="logo-bola">
+                <span class="marca-nombre">
+                    BALLDRAGON
+                    <small>JAPANESE FINE DINING</small>
+                </span>
+            </a>
+
+            <nav class="menu-principal" id="primary-navigation">
+                <a href="index.html">HOME</a>
+                <a href="equipo.html">THE TEAM</a>
+                <a href="carta.html">MENU</a>
+                <a href="contacto.html">CONTACT</a>
+                <a href="contacto.html#reservas" class="boton-reserva">RESERVE</a>
+            </nav>
+
+            <!-- Mantengo las tres lineas del menu y las sustituyo por una x cuando se abre el menu -->
+            <button class="menu-toggle" id="nav-icon"
+                    aria-label="Open menu"
+                    aria-controls="primary-navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="portada contenedor">
+            <div class="portada-contenido">
+                <p class="etiqueta">JAPANESE DINING INSPIRED BY DRAGON BALL</p>
+                <h1>A feast fit<br>for a Saiyan.</h1>
+                <p class="portada-descripcion">
+                    Japanese sushi, fiery ramen and Dragon Ball-inspired
+                    specials, served beneath Shenron.
+                </p>
+
+                <div class="botones">
+                    <a href="contacto.html#reservas" class="boton boton-rojo">RESERVE </a>
+                    <a href="carta.html" class="boton boton-borde">EXPLORE THE MENU</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRESENTACIÓN DEL RESTAURANTE -->
+        <section class="restaurante contenedor seccion">
+            <p class="etiqueta titulo-seccion">01 / THE RESTAURANT</p>
+
+            <div class="restaurante-contenido">
+                <img src="../imagenes/inicio/vitrina-figuras-dragon-ball.jpg"
+                     alt="Collection of Dragon Ball figures in the restaurant">
+
+                <div class="restaurante-texto">
+                    <h2>Inside the<br>Dragon's Den.</h2>
+
+                    <p>
+                        Shenron hangs above the sushi counter, while the
+                        Dragon Balls glow beneath the warm restaurant lights.
+                        A place inspired by Japanese culture and Dragon Ball.
+                    </p>
+
+                    <p>
+                        You can discover figures of Goku, Vegeta and
+                        Master Roshi throughout the dining room.
+                    </p>
+
+                    <p>
+                        Choose the sushi counter to watch our chefs,
+                        or enjoy a quiet dinner in one of our booths.
+                    </p>
+
+                    <p>
+                        Our team combines traditional Japanese cooking
+                        with dishes inspired by the Dragon Ball universe.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCIA OMAKASE -->
+        <section class="omakase contenedor seccion">
+            <div class="omakase-texto">
+                <p class="etiqueta">THE CHEF'S COUNTER</p>
+                <h2>Omakase at BallDragon.</h2>
+
+                <p>
+                    Omakase means leaving the choice to the chef.
+                    Watch each course being prepared at our sushi counter,
+                    using fresh ingredients and traditional techniques.
+                </p>
+
+                <p>
+                    Our selection changes with the season,
+                    making every visit a different experience.
+                </p>
+
+                <div class="precios-omakase">
+                    <div>
+                        <h3>Essence</h3>
+                        <p>5 courses · €65 per person</p>
+                    </div>
+                    <div>
+                        <h3>Gran Omakase</h3>
+                        <p>9 courses · €110 per person</p>
+                    </div>
+                </div>
+
+                <a href="carta.html#omakase" class="boton boton-borde">
+                    EXPLORE TASTING MENUS
+                </a>
+            </div>
+
+            <img src="../imagenes/inicio/chef-preparando-nigiri.jpg"
+                 alt="Chef preparing nigiri sushi">
+        </section>
+
+        <!-- ACCESOS A OTRAS PÁGINAS -->
+        <section class="descubrir contenedor seccion">
+            <p class="etiqueta">03 / EXPLORE THE EXPERIENCE</p>
+            <h2>Discover BALLDRAGON</h2>
+
+            <div class="tarjetas">
+                <a href="equipo.html" class="tarjeta">
+                    <img src="../imagenes/inicio/acceso-equipo.jpg"
+                         alt="The BallDragon kitchen team">
+                    <h3>Our team</h3>
+                    <p>Meet the people behind each dish.</p>
+                </a>
+
+                <a href="carta.html" class="tarjeta">
+                    <img src="../imagenes/inicio/acceso-carta.jpg"
+                         alt="Japanese food from the BallDragon menu">
+                    <h3>The menu</h3>
+                    <p>Dragon Ball specials, Japanese classics and tasting menus.</p>
+                </a>
+
+                <a href="contacto.html#reservas" class="tarjeta">
+                    <img src="../imagenes/inicio/acceso-reservas.jpg"
+                         alt="Dining room prepared for guests">
+                    <h3>Reserve a table</h3>
+                    <p>Choose the sushi counter or a table in the dining room.</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- GALERÍA DE IMÁGENES -->
+        <section class="galeria contenedor seccion">
+            <p class="etiqueta">PHOTO GALLERY</p>
+            <h2>From the dining room to the table.</h2>
+            <p class="introduccion">
+                Discover the restaurant, our Dragon Ball collection
+                and some dishes from the tasting menu.
+            </p>
+
+            <!-- Grid con fotografías de distinto tamaño -->
+            <div class="galeria-cuadricula">
+
+                <figure class="foto-principal">
+                    <img src="../imagenes/inicio/comedor-shenron.jpg"
+                         alt="Japanese dining room beneath Shenron">
+                    <figcaption>The dining room beneath Shenron</figcaption>
+                </figure>
+
+                <figure class="foto-nigiri">
+                    <img src="../imagenes/inicio/nigiri-omakase.jpg"
+                         alt="Nigiri from the omakase menu">
+                    <figcaption>Nigiri from the omakase menu</figcaption>
+                </figure>
+
+                <figure class="foto-bola">
+                    <img src="../imagenes/inicio/bola-cuatro-estrellas.jpg"
+                         alt="Four-Star Dragon Ball on display">
+                    <figcaption>The Four-Star Dragon Ball on display</figcaption>
+                </figure>
+
+                <figure class="foto-te">
+                    <img src="../imagenes/inicio/te-sake-aperitivos.jpg"
+                         alt="Japanese tea and appetizers">
+                    <figcaption>Tea, sake and small bites</figcaption>
+                </figure>
+
+                <figure class="foto-menu">
+                    <img src="../imagenes/inicio/mesa-menu-degustacion.jpg"
+                         alt="Japanese tasting menu">
+                    <figcaption>A table set for the tasting menu</figcaption>
+                </figure>
+
+                <figure class="foto-wagyu">
+                    <img src="../imagenes/inicio/tataki-wagyu-galeria.jpg"
+                         alt="Wagyu tataki">
+                    <figcaption>Seared wagyu tataki</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- HISTORIA Y FILOSOFÍA -->
+        <section class="historia contenedor seccion">
+            <p class="etiqueta">05 / MORE ABOUT THE RESTAURANT</p>
+            <h2>A small place with a big idea.</h2>
+
+            <p class="introduccion">
+                BALLDRAGON is a place for a special dinner, a celebration
+                or simply enjoying good Japanese food with friends.
+                Our restaurant brings together the elegance of Japanese
+                dining and the imagination of Dragon Ball.
+            </p>
+
+            <p class="introduccion">
+                Natural materials, warm lighting, traditional details
+                and carefully prepared dishes create a comfortable
+                atmosphere where every guest can enjoy the experience.
+            </p>
+
+            <div class="tarjetas-info">
+                <article>
+                    <p class="etiqueta">THE DINING ROOM</p>
+                    <h3>A calm and welcoming atmosphere</h3>
+                    <p>
+                        A small number of tables, comfortable seating
+                        and a sushi counter where guests can watch
+                        the chefs preparing their food.
+                    </p>
+                </article>
+
+                <article>
+                    <p class="etiqueta">THE KITCHEN</p>
+                    <h3>Traditional ideas with our own style</h3>
+                    <p>
+                        Fresh fish, rice, vegetables and Japanese
+                        ingredients are combined with creative
+                        presentations inspired by Dragon Ball.
+                    </p>
+                </article>
+
+                <article>
+                    <p class="etiqueta">THE SERVICE</p>
+                    <h3>Good food should feel easy to enjoy</h3>
+                    <p>
+                        Our team wants every visit to feel special,
+                        offering friendly service without losing
+                        the relaxed atmosphere of the restaurant.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- EXPERIENCIA DEL CLIENTE -->
+        <section class="experiencia contenedor seccion">
+            <p class="etiqueta">06 / YOUR VISIT, FROM START TO FINISH</p>
+            <h2>Every visit has its own rhythm.</h2>
+
+            <div class="experiencia-columnas">
+                <p>
+                    When you arrive, our team welcomes you and takes
+                    you to your table. You can start with a drink
+                    while discovering the restaurant and its decoration.
+                </p>
+
+                <p>
+                    The dishes arrive at a comfortable pace so you
+                    can enjoy their flavours, presentation and
+                    the experience of Japanese dining.
+                </p>
+            </div>
+
+            <p class="introduccion">
+                For us, hospitality is just as important as cooking.
+                We want guests to enjoy their evening without rushing.
+            </p>
+        </section>
+
+        <!-- VALORES DEL RESTAURANTE -->
+        <section class="valores contenedor seccion">
+            <p class="etiqueta">07 / SOME THINGS WE VALUE</p>
+            <h2>Not everything needs to be complicated.</h2>
+
+            <div class="valor">
+                <span>01</span>
+                <h3>Good ingredients</h3>
+                <p>
+                    Seasonal vegetables, selected seafood and
+                    carefully prepared rice are essential to our cooking.
+                </p>
+            </div>
+
+            <div class="valor">
+                <span>02</span>
+                <h3>A comfortable place</h3>
+                <p>
+                    Everyone is welcome, whether they know Japanese
+                    cuisine or are discovering it for the first time.
+                </p>
+            </div>
+
+            <div class="valor">
+                <span>03</span>
+                <h3>Time to enjoy it</h3>
+                <p>
+                    Good food is even better when you can share it
+                    with friends and family without watching the clock.
+                </p>
+            </div>
+        </section>
+
+        <!-- RESERVAS -->
+        <section class="visita contenedor seccion">
+            <div>
+                <h2>Plan your visit.</h2>
+                <p>
+                    Choose a seat at the sushi counter
+                    or a table in the dining room.
+                </p>
+                <a href="contacto.html#reservas" class="boton boton-rojo">RESERVE</a>
+            </div>
+
+            <div>
+                <p class="etiqueta">DAYS & LOCATION</p>
+                <p>Tuesday - Sunday<br>Granada, Spain</p>
+            </div>
+
+            <div>
+                <p class="etiqueta">CELEBRATIONS & GROUPS</p>
+                <p>
+                    Tell us about your occasion,
+                    preferred seating or dietary requirements.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+        <div class="contenedor pie-columnas">
+
+            <div>
+                <a href="index.html" class="marca">
+                    <img src="../imagenes/comunes/bola-logo.png" alt="" class="logo-bola">
+                    <span class="marca-nombre">BALLDRAGON</span>
+                </a>
+                <p>Japanese dining inspired by Dragon Ball.</p>
+            </div>
+
+            <div>
+                <p class="etiqueta">EXPLORE</p>
+                <nav class="enlaces-pie">
+                    <a href="index.html">Home</a>
+                    <a href="equipo.html">The Team</a>
+                    <a href="carta.html">Menu</a>
+                    <a href="contacto.html">Contact</a>
+                </nav>
+            </div>
+
+            <div>
+                <p class="etiqueta">PLAN YOUR VISIT</p>
+                <p>Granada, Spain · Tuesday - Sunday</p>
+                <a href="contacto.html#reservas" class="boton boton-rojo">RESERVE</a>
+            </div>
+        </div>
+
+        <div class="contenedor pie-final">
+            <small>© 2026 BALLDRAGON</small>
+            
+        </div>
+    </footer>
+
+</body>
+</html>

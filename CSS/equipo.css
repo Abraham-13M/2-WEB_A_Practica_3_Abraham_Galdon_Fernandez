@@ -1,0 +1,389 @@
+/* Comparto la cabecera, los colores y las fuentes */
+@import url("style.css");
+
+/* PRESENTACIÓN DEL EQUIPO */
+.equipo-intro {
+
+    .intro-contenido p {
+        font-size: clamp(1rem, 1.2vw, 1.3rem);
+    }
+
+    .intro-enlaces {
+
+        /* Destaco el botón principal cuando paso el ratón */
+        .boton-rojo:hover {
+            background-color: var(--dorado);
+            color: var(--marron);
+        }
+
+        /* Mantengo el mismo efecto en el botón secundario */
+        .boton-borde:hover {
+            background-color: var(--dorado);
+            color: var(--marron);
+        }
+    }
+
+}
+
+/* CHEF PRINCIPAL */
+.chef-principal {
+
+    .principal-contenido {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: clamp(2rem, 5vw, 6rem);
+        margin-top: 3rem;
+    }
+
+    img {
+        width: 100%;
+        height: auto; /* Conservo la fotografía completa de Roshi */
+        border-radius: 6px;
+    }
+
+    h2 {
+        font-size: clamp(3.5rem, 5vw, 5rem);
+    }
+
+    p {
+        margin-bottom: 1.5rem;
+    }
+}
+
+/* FOTOGRAFÍA CONJUNTA */
+.equipo-grupo {
+
+    .grupo-contenido {
+        display: grid;
+        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+        align-items: center;
+        gap: 4rem;
+        margin-top: 3rem;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+    }
+
+    .grupo-texto {
+        h3 {
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+        }
+
+        p {
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--dorado);
+        }
+    }
+}
+
+/* PROVEEDORES */
+.proveedores {
+
+    .introduccion-equipo {
+        margin-bottom: 3rem;
+    }
+
+    .proveedores-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+
+        article {
+            padding: 2rem;
+            border: 1px solid var(--dorado);
+            border-radius: 4px;
+
+            h3 {
+                margin-bottom: 1.5rem;
+            }
+        }
+    }
+}
+
+/* ORGANIZACIÓN DE LA COCINA */
+.dos-columnas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(2rem, 4vw, 5rem);
+
+    p {
+        font-size: 1.1rem;
+    }
+}
+
+.organizacion {
+
+    .frase-equipo {
+        margin-top: 3rem;
+        padding-top: 2rem;
+        border-top: 1px solid var(--dorado);
+        font-size: clamp(1.2rem, 2vw, 1.6rem);
+    }
+
+    /* Añado una explicación debajo de la frase principal */
+    .frase-explicacion {
+        max-width: 1000px;
+        margin-top: 1.5rem;
+        font-size: 1.1rem;
+    }
+}
+
+
+/* BIOGRAFÍAS DEL EQUIPO */
+.biografias {
+
+    .biografias-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+        margin-top: 4rem;
+    }
+
+    .ficha-chef {
+        display: grid;
+
+        /* Coloco la foto a la izquierda y el texto a la derecha */
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+
+        /* Organizo la posición de cada parte de la tarjeta */
+        grid-template-areas:
+            "foto texto"
+            "foto descripcion"
+            "foto redes"
+            "pie pie";
+
+        grid-template-rows: auto auto 1fr auto;
+        gap: 1.5rem;
+        padding: 1.5rem;
+
+        background-color: var(--crema-cabecera);
+        border: 1px solid var(--dorado);
+        border-radius: 6px;
+
+        > img {
+            grid-area: foto;
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        .ficha-texto {
+            grid-area: texto;
+
+            h3 {
+                font-size: clamp(2rem, 3vw, 3rem);
+                margin-bottom: 1rem;
+            }
+
+            .etiqueta {
+                font-size: .65rem;
+            }
+
+            p {
+                font-size: .9rem;
+            }
+        }
+
+        /* Mantengo la descripción debajo del texto principal */
+        .ficha-descripcion {
+            grid-area: descripcion;
+            margin: 0;
+            font-size: .9rem;
+        }
+
+        /* Coloco las redes en el espacio libre a la derecha de la foto */
+        .redes-chef {
+            grid-area: redes;
+            align-self: end; /* coloco las redes al final del espacio libre junto a la foto*/
+
+            display: flex;
+            flex-direction: column;
+            gap: .5rem;
+
+            padding-top: 1rem;
+            font-size: .85rem;
+            color: var(--rojo);
+
+            a {
+                color: var(--rojo);
+                text-decoration: none;
+                transition: color .3s ease;
+
+                /* Cambio el color cuando paso el ratón por el enlace */
+                &:hover {
+                    color: var(--marron);
+                }
+            }
+        }
+
+        .ficha-pie {
+            grid-area: pie;
+            margin: 0;
+            padding-top: 1rem;
+            border-top: 1px solid var(--dorado);
+            font-size: .65rem;
+        }
+    }
+}
+
+/* FOTOGRAFÍAS DEL EQUIPO TRABAJANDO */
+.trabajo {
+
+    .trabajo-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 3rem 2rem;
+        margin-top: 3rem;
+
+        figure {
+            margin: 0;
+        }
+
+        img {
+            width: 100%;
+            aspect-ratio: 4 / 5; /* mantengo la misma proporcion en las seis fotos para alinear las cards*/
+
+            /* Relleno las seis cajas y mantengo las caras visibles */
+            object-fit: cover;
+            object-position: center top;
+
+            border-radius: 6px;
+        }
+
+        figcaption {
+            h3 {
+                margin: 1.5rem 0 .5rem;
+            }
+
+            .cargo-chef {
+                color: var(--rojo);
+                font-size: .75rem;
+                font-weight: 600;
+                letter-spacing: 1px;
+                margin-bottom: 1rem;
+            }
+
+            p {
+                font-size: .9rem;
+                margin-top: 0;
+                margin-bottom: 1rem;
+            }
+
+            /* Reservo espacio para la primera descripción
+               y alineo el segundo párrafo de cada trabajador */
+            p:nth-of-type(2) {
+                min-height: 3.4em;
+            }
+        }
+    }
+}
+
+/* PREPARACIÓN DEL SERVICIO */
+.servicio {
+
+    .momentos-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+        margin-top: 4rem;
+
+        article {
+            padding-top: 2rem;
+            border-top: 1px solid var(--dorado);
+
+            h3 {
+                font-size: clamp(2rem, 2.5vw, 2.8rem);
+
+                /* Reservo espacio para dos líneas de título */
+                min-height: 2em;
+                margin: 1rem 0;
+            }
+        }
+    }
+}
+
+/* FILOSOFÍA DEL EQUIPO */
+.filosofia {
+
+    .filosofia-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+        margin-top: 4rem;
+
+        article {
+            padding: 2rem;
+            background-color: var(--crema-cabecera);
+            border: 1px solid var(--dorado);
+            border-radius: 6px;
+        }
+    }
+
+    .nota-final {
+        margin-top: 4rem;
+        padding-top: 2rem;
+        border-top: 1px solid var(--dorado);
+    }
+}
+
+/* TEXTO DE INTRODUCCIÓN */
+.introduccion-equipo {
+    max-width: 1200px;
+    font-size: clamp(1rem, 1.2vw, 1.2rem);
+    margin-bottom: 2rem;
+}
+
+/* TABLETS */
+@media (max-width: 1000px) {
+
+    .chef-principal .principal-contenido,
+    .equipo-grupo .grupo-contenido,
+    .biografias .biografias-cuadricula {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .proveedores .proveedores-cuadricula,
+    .trabajo .trabajo-cuadricula,
+    .servicio .momentos-cuadricula,
+    .filosofia .filosofia-cuadricula {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .chef-principal img {
+        max-width: 520px;
+    }
+}
+
+/* MÓVILES */
+@media (max-width: 650px) {
+
+    .biografias .ficha-chef {
+        grid-template-columns: minmax(0, 1fr);
+
+        /* Pongo los elementos uno debajo de otro en móvil */
+        grid-template-areas:
+            "foto"
+            "texto"
+            "descripcion"
+            "redes"
+            "pie";
+
+        grid-template-rows: auto;
+
+        .redes-chef {
+            align-self: start;
+        }
+    }
+
+    .dos-columnas,
+    .proveedores .proveedores-cuadricula,
+    .trabajo .trabajo-cuadricula,
+    .servicio .momentos-cuadricula,
+    .filosofia .filosofia-cuadricula {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

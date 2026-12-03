@@ -1,0 +1,950 @@
+/* Importo las dos familias de letras del diseño */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap');
+
+/* PALETA DE COLORES */
+:root {
+    --crema: #e6d9be;
+    --crema-cabecera: rgba(215, 196, 160, .92);
+    --marron: #271810;
+    --rojo: #922f26;
+    --dorado: #c19a64;
+    --texto: #35251d;
+}
+
+/* ESTILOS GENERALES */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--crema);
+    color: var(--texto);
+    font-family: 'Inter', sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* Centro el contenido y evito que se haga demasiado ancho */
+.contenedor {
+    width: 90%; /* Dejo un margen a los lados y limito el ancho para que el contenido no se estire demasiado*/
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.seccion {
+    padding: clamp(3rem, 5vw, 5rem) 0;
+    border-bottom: 1px solid var(--dorado);
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    line-height: 1;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: clamp(3rem, 5vw, 5rem);
+    margin-bottom: 2rem;
+}
+
+h3 {
+    font-size: clamp(1.8rem, 2.5vw, 2.5rem);
+}
+
+p {
+    line-height: 1.7;
+}
+
+.etiqueta {
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--rojo);
+}
+
+/* LOGOTIPO */
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    .logo-bola {
+        width: 55px;
+        height: auto; /* Conservo la proporción del logotipo */
+    }
+
+    .marca-nombre {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: clamp(1.5rem, 2vw, 2rem);
+        font-weight: 600;
+        line-height: 1;
+
+        small {
+            display: block;
+            margin-top: .5rem;
+            font-family: 'Inter', sans-serif;
+            font-size: .55rem;
+            letter-spacing: 2px;
+        }
+    }
+}
+
+/* BOTONES */
+.boton {
+    display: inline-block;
+    padding: 1rem 1.8rem;
+    border-radius: 4px;
+    font-size: .8rem;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+
+    /* Suavizo el cambio de color al pasar el ratón */
+    transition: background-color .3s ease, color .3s ease;
+
+    &.boton-rojo {
+        background-color: var(--rojo);
+        color: var(--crema);
+
+        &:hover {
+            background-color: var(--marron);
+        }
+    }
+
+    &.boton-borde {
+        border: 1px solid var(--dorado);
+        color: var(--crema);
+
+        &:hover {
+            background-color: var(--dorado);
+            color: var(--marron);
+        }
+    }
+}
+
+/* CABECERA Y NAVEGACIÓN */
+.cabecera {
+    position: sticky; /* Mantengo la cabecera arriba al hacer scroll */
+    top: 0;
+    z-index: 100;
+    background-color: var(--crema-cabecera);
+    color: var(--marron);
+
+    .cabecera-interior {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        min-height: 105px;
+    }
+
+    .menu-principal {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+
+        a {
+            font-size: .8rem;
+            white-space: nowrap;
+            transition: color .3s ease;
+
+            &:hover {
+                color: var(--rojo);
+            }
+        }
+
+        .boton-reserva {
+            padding: 1rem 1.5rem;
+            background-color: var(--rojo);
+            color: var(--crema);
+            border-radius: 4px;
+
+            &:hover {
+                color: var(--crema);
+                background-color: var(--marron);
+            }
+        }
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+}
+
+/* HERO DE INICIO */
+.portada {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* divido el hero en dos columnas y evito que el contenido desborde su espacio*/
+    align-items: center;
+
+    min-height: 620px;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    border-radius: 12px;
+    overflow: hidden;
+
+    background-image: url("../imagenes/inicio/portada-shenron.jpg");
+    background-size: cover;
+    background-position: center;
+
+    .portada-contenido {
+        padding: clamp(2rem, 4vw, 5rem);
+        color: var(--crema);
+    }
+
+    .etiqueta {
+        color: var(--dorado);
+    }
+
+    h1 {
+        font-size: clamp(3.5rem, 6vw, 7rem);
+        line-height: .95;
+        margin: 2rem 0;
+    }
+
+    .portada-descripcion {
+        max-width: 550px;
+        font-size: clamp(1rem, 1.2vw, 1.3rem);
+    }
+
+    .botones {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-top: 2.5rem;
+
+        /* Cambio el rojo por beige para destacar el botón al pasar el ratón */
+        .boton-rojo:hover {
+            background-color: var(--crema);
+            color: var(--marron);
+        }
+    }
+}
+
+/* HERO DE EQUIPO, CARTA Y CONTACTO */
+main .hero-interior {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    min-height: 620px;
+    padding: clamp(2rem, 4vw, 5rem);
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+
+    background-color: var(--marron);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    color: var(--crema);
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+
+    h1 {
+        max-width: 55%;
+        font-size: clamp(3.5rem, 6vw, 7rem);
+        margin: 1.5rem 0;
+    }
+
+    .etiqueta {
+        color: var(--dorado);
+    }
+
+    /* Mantengo el texto en la zona izquierda para que no invada la foto */
+    .intro-contenido,
+    .intro-fila {
+        display: block;
+        max-width: 52%;
+    }
+
+    p:not(.etiqueta) {
+        max-width: 100%;
+    }
+
+    .intro-enlaces,
+    .enlaces-carta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-top: 2rem;
+    }
+}
+
+/* Cambio únicamente la fotografía de cada hero */
+
+main .equipo-intro.hero-interior {
+    background-image: url("../imagenes/equipo/equipo-hero.webp");
+    background-size: cover;
+    background-position: center;
+
+    /* Coloco el título dentro de la parte oscura */
+    h1 {
+        max-width: 30%;
+        font-size: clamp(3rem, 4vw, 4.5rem);
+    }
+
+    /* Limito el texto para que no llegue a los trabajadores */
+    .intro-contenido {
+        max-width: 30%;
+    }
+
+    .intro-enlaces {
+        gap: .75rem;
+
+        a {
+            padding: .8rem 1rem;
+            font-size: .75rem;
+        }
+    }
+}
+
+main .carta-intro.hero-interior {
+    background-image: url("../imagenes/carta/menu-hero-degradado.webp");
+    background-size: cover;
+    background-position: center;
+
+    /* Mantengo el título dentro de la zona oscura */
+    h1 {
+        max-width: 40%;
+        font-size: clamp(3rem, 5vw, 6rem);
+    }
+
+    /* Evito que la descripción se extienda sobre el sushi */
+    .intro-fila {
+        max-width: 32%;
+    }
+
+    /* Dejo espacio entre los enlaces y permito que cambien de línea */
+    .enlaces-carta {
+        gap: .75rem;
+        flex-wrap: wrap;
+
+        a {
+            /* Suavizo el cambio de color de los enlaces */
+            transition: color .3s ease;
+
+            /* Cambio el texto a rojo al pasar el ratón */
+            &:hover {
+                color: var(--rojo);
+            }
+        }
+    }
+}
+
+main .contacto-intro.hero-interior {
+    background-image: url("../imagenes/contacto/contacto-hero.webp");
+
+    /* Limito los párrafos para mantenerlos en la zona oscura */
+    p:not(.etiqueta) {
+        max-width: 35%;
+    }
+}
+
+/* PRESENTACIÓN DEL RESTAURANTE */
+.restaurante {
+
+    .titulo-seccion {
+        margin-bottom: 3rem;
+    }
+
+    .restaurante-contenido {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: clamp(2rem, 5vw, 6rem);
+    }
+
+    img {
+        width: 100%;
+        height: auto; /* Muestro la vitrina completa */
+        border-radius: 8px;
+    }
+
+    .restaurante-texto p {
+        font-size: 1.05rem;
+        margin-bottom: 1.5rem;
+    }
+}
+
+/* EXPERIENCIA OMAKASE */
+.omakase {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    min-height: 590px;
+    margin-top: 4rem;
+    padding: 0;
+    background-color: var(--marron);
+    color: var(--crema);
+    border-radius: 10px;
+    overflow: hidden;
+
+    .omakase-texto {
+        padding: clamp(2rem, 3vw, 3.5rem);
+    }
+
+    .etiqueta {
+        color: var(--dorado);
+    }
+
+    h2 {
+        font-size: clamp(2.5rem, 3.6vw, 4.25rem);
+        margin: 1.5rem 0;
+    }
+
+    > img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    /* Organizo los dos precios en columnas iguales */
+    .precios-omakase {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+        padding-top: 1rem;
+        margin: 2rem 0;
+        border-top: 1px solid var(--dorado);
+
+        h3 {
+            font-size: clamp(1.7rem, 2vw, 2rem);
+            margin-bottom: .5rem;
+        }
+
+        p {
+            font-size: .85rem;
+        }
+    }
+}
+
+/* ACCESOS A LAS OTRAS PÁGINAS */
+.descubrir {
+
+    .tarjetas {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+        align-items: start;
+    }
+
+    .tarjeta {
+        display: block;
+
+        img {
+            width: 100%;
+            height: auto; /* Mantengo las proporciones de cada imagen */
+            border-radius: 6px;
+
+            /* Suavizo el movimiento cuando paso el ratón */
+            transition: transform .3s ease;
+        }
+
+        /* Elevo ligeramente la imagen para destacar la tarjeta */
+        &:hover img {
+            transform: translateY(-8px);
+        }
+
+        h3 {
+            margin: 1.5rem 0 .5rem;
+            transition: color .3s ease;
+        }
+
+        &:hover h3 {
+            color: var(--rojo);
+        }
+
+        p {
+            font-size: .9rem;
+        }
+    }
+}
+
+/* GALERÍA DE INICIO */
+.galeria {
+
+    .introduccion {
+        margin-bottom: 2rem;
+    }
+
+    .galeria-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 1.5rem;
+
+        /* Distribuyo las fotos de manera parecida al mockup */
+        grid-template-areas: /* doy mas espacio a la foto principal y las distribuyo*/
+            "principal principal principal principal nigiri nigiri"
+            "principal principal principal principal bola bola"
+            "te te menu menu wagyu wagyu";
+
+        figure {
+            margin: 0;
+        }
+
+        img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 6px;
+        }
+
+        figcaption {
+            font-size: .85rem;
+            margin-top: .7rem;
+        }
+
+        .foto-principal {
+            grid-area: principal;
+
+            img {
+                height: 550px;
+            }
+        }
+
+        .foto-nigiri {
+            grid-area: nigiri;
+        }
+
+        .foto-bola {
+            grid-area: bola;
+        }
+
+        .foto-te {
+            grid-area: te;
+        }
+
+        .foto-menu {
+            grid-area: menu;
+        }
+
+        .foto-wagyu {
+            grid-area: wagyu;
+        }
+    }
+}
+
+/* HISTORIA DEL RESTAURANTE */
+.historia {
+
+    .introduccion {
+        max-width: 1300px;
+        font-size: clamp(1rem, 1.2vw, 1.2rem);
+        margin-bottom: 2rem;
+    }
+
+    .tarjetas-info {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+        margin-top: 4rem;
+
+        article {
+            padding: 2rem;
+            background-color: var(--crema);
+            border: 1px solid var(--dorado);
+            border-radius: 6px;
+        }
+    }
+}
+
+/* EXPERIENCIA DEL CLIENTE */
+.experiencia {
+
+    .experiencia-columnas {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 4rem;
+        margin-bottom: 3rem;
+
+        p {
+            font-size: 1.15rem;
+        }
+    }
+}
+
+/* VALORES DEL RESTAURANTE */
+.valores {
+
+    .valor {
+        display: grid;
+        grid-template-columns: 70px minmax(0, 1fr) minmax(0, 1.5fr);
+        align-items: center;
+        gap: 2rem;
+        padding: 2rem 0;
+        border-top: 1px solid var(--dorado);
+
+        span {
+            color: var(--rojo);
+        }
+
+        h3, p {
+            margin: 0;
+        }
+    }
+}
+
+/* INFORMACIÓN PARA RESERVAR */
+.visita {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr));
+    gap: 4rem;
+
+    padding: clamp(2rem, 3vw, 3rem);
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+    border: 1px solid var(--dorado);
+    border-radius: 8px;
+
+    h2 {
+        font-size: clamp(2.8rem, 4vw, 4rem);
+    }
+}
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    padding: 4rem 0 2rem;
+    background-color: var(--marron);
+    color: var(--crema);
+
+    .pie-columnas {
+        display: grid;
+        grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr));
+        gap: 4rem;
+        margin-bottom: 4rem;
+    }
+
+    .enlaces-pie {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+
+        a:hover {
+            color: var(--dorado);
+        }
+    }
+
+    .etiqueta {
+        color: var(--dorado);
+    }
+
+    .boton-rojo:hover {
+        background-color: var(--crema);
+        color: var(--marron);
+    }   
+
+    .pie-final {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding-top: 2rem;
+        border-top: 1px solid var(--dorado);
+        font-size: .75rem;
+    }
+}
+
+/* TABLETS */
+@media (max-width: 1000px) {
+
+    .restaurante .restaurante-contenido,
+    .omakase {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .omakase > img {
+        height: auto;
+    }
+
+    .descubrir .tarjetas,
+    .historia .tarjetas-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .galeria .galeria-cuadricula {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "principal principal"
+            "nigiri bola"
+            "te menu"
+            "wagyu wagyu";
+
+        .foto-principal img {
+            height: 420px;
+        }
+    }
+
+    .valores .valor {
+        grid-template-columns: 50px minmax(0, 1fr);
+
+        p {
+            grid-column: 2;
+        }
+    }
+
+    .visita,
+    .pie-pagina .pie-columnas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MENÚ RESPONSIVE, BASADO EN VISUAL POETRY */
+@media (max-width: 900px) {
+
+    .cabecera {
+
+        .marca {
+            position: relative;
+            z-index: 3;
+        }
+
+        .menu-toggle {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 5px;
+            padding: 10px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+
+            position: relative;
+            z-index: 3;
+
+            span {
+                width: 28px;
+                height: 3px;
+                background-color: var(--marron);
+            }
+        }
+
+        /* convierto la navegacion en un panel que ocupa la pantalla cuando abro el menu*/
+        .menu-principal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 2rem;
+            padding: 2rem;
+
+            background-color: var(--marron);
+            opacity: 0;
+            visibility: hidden;
+
+            /* Abro el panel con opacidad, sin transformaciones */
+            transition: opacity .3s ease;
+
+            a {
+                color: var(--crema);
+                font-size: 1.2rem;
+                text-align: center;
+            }
+        }
+    }
+
+    body.menu-open {
+        overflow: hidden;
+
+        .cabecera {
+
+            .marca {
+                color: var(--crema);
+            }
+
+            .menu-principal {
+                opacity: 1;
+                visibility: visible;
+            }
+
+            /* Sustituyo las líneas por una X sin girarlas */
+            .menu-toggle {
+                span {
+                    display: none;
+                }
+
+                &::after {
+                    content: "×";
+                    color: var(--crema);
+                    font-size: 2rem;
+                }
+            }
+        }
+    }
+
+    main .carta-intro.hero-interior {
+
+    .intro-fila {
+        max-width: 55%;
+    }
+
+    .enlaces-carta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: .75rem;
+    }
+}
+}
+
+
+
+/* MÓVILES */
+@media (max-width: 650px) {
+
+    .seccion {
+        padding: 3rem 0;
+    }
+
+    h2 {
+        font-size: clamp(2.5rem, 8vw, 3rem);
+    }
+
+    .marca {
+        gap: .5rem;
+
+        .logo-bola {
+            width: 40px;
+        }
+
+        .marca-nombre {
+            font-size: 1.5rem;
+        }
+    }
+
+    .cabecera .cabecera-interior {
+        min-height: 80px;
+    }
+
+    .portada {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 580px;
+        margin-top: 1.5rem;
+
+        .portada-contenido {
+            padding: 2rem;
+        }
+
+        h1 {
+            font-size: clamp(3rem, 10vw, 5rem);
+        }
+    }
+
+    main .hero-interior {
+        justify-content: flex-start;
+        min-height: 0;
+        padding: 2rem;
+        padding-bottom: clamp(250px, 65vw, 370px);
+        background-position: center bottom;
+        background-size: 85% auto;
+
+        h1,
+        p:not(.etiqueta) {
+            max-width: 100%;
+        }
+    }
+
+    main .equipo-intro.hero-interior {
+
+        h1 {
+            max-width: 100%;
+            font-size: clamp(2.8rem, 9vw, 4rem);
+        }
+
+        .intro-contenido {
+            max-width: 100%;
+        }
+    }
+
+    main .carta-intro.hero-interior {
+        h1,
+        .intro-fila {
+            max-width: 100%;
+        }
+
+        
+    }
+
+    /* Aprovecho el ancho disponible para leer el texto en móvil */
+    main .contacto-intro.hero-interior {
+
+        p:not(.etiqueta) {
+            max-width: 100%;
+        }
+    }
+
+    .restaurante .restaurante-contenido {
+        gap: 2rem;
+    }
+
+    .omakase {
+        .omakase-texto {
+            padding: 2rem;
+        }
+
+        .precios-omakase {
+            grid-template-columns: minmax(0, 1fr);
+        }
+    }
+
+    .descubrir .tarjetas,
+    .historia .tarjetas-info,
+    .experiencia .experiencia-columnas {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .galeria .galeria-cuadricula {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "principal"
+            "nigiri"
+            "bola"
+            "te"
+            "menu"
+            "wagyu";
+
+        img,
+        .foto-principal img {
+            height: 250px;
+        }
+    }
+
+    .valores .valor {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+
+        p {
+            grid-column: auto;
+        }
+    }
+
+    .visita,
+    .pie-pagina .pie-columnas {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+    }
+
+    .pie-pagina .pie-final {
+        flex-direction: column;
+    }
+}

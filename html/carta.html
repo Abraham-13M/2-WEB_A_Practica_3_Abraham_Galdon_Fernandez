@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu | BallDragon</title>
+    <link rel="stylesheet" href="../CSS/carta.css">
+    <script src="../menu.js" defer></script>
+</head>
+<body>
+
+    <!-- Mantengo la misma cabecera para que la navegacion sea igual en todas las paginas -->
+    <header class="cabecera">
+        <div class="contenedor cabecera-interior">
+            <a href="index.html" class="marca">
+                <img src="../imagenes/comunes/bola-logo.png"
+                     alt="" class="logo-bola">
+
+                <span class="marca-nombre">
+                    BALLDRAGON
+                    <small>JAPANESE FINE DINING</small>
+                </span>
+            </a>
+
+            <nav class="menu-principal" id="primary-navigation">
+                <a href="index.html">HOME</a>
+                <a href="equipo.html">THE TEAM</a>
+                <a href="carta.html">MENU</a>
+                <a href="contacto.html">CONTACT</a>
+                <a href="contacto.html#reservas" class="boton-reserva">RESERVE</a>
+            </nav>
+
+            <button class="menu-toggle" id="nav-icon"
+                    aria-label="Open menu"
+                    aria-controls="primary-navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN Y ENLACES A LAS SECCIONES -->
+        <section class="carta-intro contenedor seccion hero-interior">
+            <p class="etiqueta">
+                JAPANESE COOKING · DRAGON BALL SPECIALS
+            </p>
+
+            <h1>Our menu.</h1>
+
+            <div class="intro-fila">
+                <p>
+                    Explore our Dragon Ball specials, Japanese
+                    classics and two tasting menus.
+                </p>
+
+                <nav class="enlaces-carta">
+                    <a href="#especiales">SPECIALS</a>
+                    <a href="#platos">À LA CARTE</a>
+                    <a href="#omakase">OMAKASE</a>
+                    <a href="#alergenos">DIETARY INFO</a>
+                </nav>
+            </div>
+        </section>
+
+        <!-- ESPECIALES INSPIRADOS EN DRAGON BALL -->
+        <section class="especiales contenedor seccion" id="especiales">
+            <h2>Dragon Ball specials</h2>
+
+            <p class="introduccion-carta">
+                Three dishes inspired by the series, from a
+                spicy bowl of ramen to a Four&#8209;Star dessert.
+            </p>
+
+            <div class="especiales-cuadricula">
+
+                <article class="especial">
+                    <img src="../imagenes/carta/ramen-saiyan.jpg"
+                         alt="Spicy Saiyan Fire Ramen">
+
+                    <div class="especial-contenido">
+                        <p class="etiqueta">HOT NOODLES</p>
+
+                        <div class="nombre-precio">
+                            <h3>Saiyan Fire Ramen</h3>
+                            <span>€19</span>
+                        </div>
+
+                        <p>
+                            Roasted chilli-miso broth with seared
+                            wagyu, charred sweetcorn, scallions
+                            and a soft-boiled egg.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="especial">
+                    <img src="../imagenes/carta/sushi-shenron.jpg"
+                         alt="Shenron sushi roll">
+
+                    <div class="especial-contenido">
+                        <p class="etiqueta">SUSHI · 6 PIECES</p>
+
+                        <div class="nombre-precio">
+                            <h3>Shenron Roll</h3>
+                            <span>€16</span>
+                        </div>
+
+                        <p>
+                            Torched salmon, cucumber and avocado
+                            arranged like green dragon scales.
+                            Served with yuzu kosho.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="especial">
+                    <img src="../imagenes/carta/mochi-cuatro-estrellas.jpg"
+                         alt="Four-Star Mochi dessert">
+
+                    <div class="especial-contenido">
+                        <p class="etiqueta">DESSERT</p>
+
+                        <div class="nombre-precio">
+                            <h3>Four&#8209;Star Mochi</h3>
+                            <span>€8</span>
+                        </div>
+
+                        <p>
+                            Mandarin mochi filled with yuzu cream
+                            and topped with four edible raspberry stars.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CUATRO PLATOS DESTACADOS -->
+        <section class="platos-firma contenedor seccion" id="platos">
+            <p class="etiqueta">01 / SIGNATURE DISHES</p>
+
+            <div class="firma-cuadricula">
+
+                <article>
+                    <img src="../imagenes/carta/nigiri-toro.webp"
+                         alt="Toro nigiri on seasoned rice">
+
+                    <h3>Toro nigiri</h3>
+                    <p>
+                        Fatty tuna over seasoned rice with a
+                        touch of soy. A small bite with plenty of flavour.
+                    </p>
+                    <p class="alergenos-plato">
+                        Allergens: fish, soy
+                    </p>
+                </article>
+
+                <article>
+                    <img src="../imagenes/carta/sashimi-salmon.webp"
+                         alt="Fresh salmon sashimi">
+
+                    <h3>Salmon sashimi</h3>
+                    <p>
+                        Fresh salmon, ponzu and thinly sliced
+                        Japanese radish. Served cold and kept simple.
+                    </p>
+                    <p class="alergenos-plato">
+                        Allergens: fish, soy, wheat (ponzu)
+                    </p>
+                </article>
+
+                <article>
+                    <img src="../imagenes/carta/tataki-wagyu.webp"
+                         alt="Seared wagyu tataki">
+
+                    <h3>Wagyu tataki</h3>
+                    <p>
+                        Quickly seared wagyu, toasted sesame and
+                        a light soy dressing. Rich but balanced.
+                    </p>
+                    <p class="alergenos-plato">
+                        Allergens: soy, sesame
+                    </p>
+                </article>
+
+                <article>
+                    <img src="../imagenes/carta/bacalao-negro-miso.webp"
+                         alt="Miso-glazed black cod">
+
+                    <h3>Miso black cod</h3>
+                    <p>
+                        Black cod gently marinated in miso,
+                        then roasted until tender and full of flavour.
+                    </p>
+                    <p class="alergenos-plato">
+                        Allergens: fish, soy
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- MENÚS DEGUSTACIÓN -->
+        <section class="degustaciones contenedor seccion" id="omakase">
+            <p class="etiqueta">02 / TASTING MENUS</p>
+            <h2>Choose your tasting menu.</h2>
+
+            <div class="degustaciones-cuadricula">
+
+                <!-- MENÚ ESSENCE -->
+                <article class="degustacion esencia">
+                    <p class="etiqueta">TASTING MENU</p>
+                    <h3>Essence</h3>
+                    <p>5 courses · A shorter experience</p>
+
+                    <ol class="lista-pases">
+                        <li>Seasonal appetiser</li>
+                        <li>Toro nigiri</li>
+                        <li>Salmon sashimi</li>
+                        <li>Miso black cod</li>
+                        <li>Matcha dessert</li>
+                    </ol>
+
+                    <div class="degustacion-final">
+                        <div>
+                            <strong>65 €</strong>
+                            <small>PRICE PER PERSON</small>
+                        </div>
+
+                        <a href="contacto.html#reservas"
+                           class="boton boton-rojo">RESERVE</a>
+                    </div>
+                </article>
+
+                <!-- MENÚ GRAN OMAKASE -->
+                <article class="degustacion gran-omakase">
+                    <p class="etiqueta">TASTING MENU</p>
+                    <h3>Gran Omakase</h3>
+                    <p>9 courses · The full experience</p>
+
+                    <ol class="lista-pases">
+                        <li>Chef's seasonal appetiser</li>
+                        <li>Seasonal sashimi</li>
+                        <li>Toro nigiri</li>
+                        <li>Salmon nigiri</li>
+                        <li>Wagyu tataki</li>
+                        <li>Miso black cod</li>
+                        <li>Dashi broth</li>
+                        <li>Seasonal rice</li>
+                        <li>Matcha dessert</li>
+                    </ol>
+
+                    <div class="degustacion-final">
+                        <div>
+                            <strong>110 €</strong>
+                            <small>PRICE PER PERSON</small>
+                        </div>
+
+                        <a href="contacto.html#reservas"
+                           class="boton boton-rojo">RESERVE</a>
+                    </div>
+                </article>
+            </div>
+
+            <p class="aviso-menu">
+                Food allergies or dietary needs? Please let our
+                team know before booking. We will advise on
+                ingredients and alternatives.
+            </p>
+        </section>
+
+        <!-- EXPERIENCIA DEL MENÚ DEGUSTACIÓN -->
+        <section class="experiencia-menu contenedor seccion">
+            <p class="etiqueta">03 / THE EXPERIENCE</p>
+            <h2>A little more than a meal.</h2>
+
+            <p>
+                Both tasting menus are served course by course,
+                giving guests time to enjoy each flavour.
+                Essence is a good introduction, while Gran
+                Omakase offers a wider selection of our
+                kitchen's specialities.
+            </p>
+
+            <p>
+                We can also recommend tea pairings. Please
+                tell us about allergies when reserving, so
+                the team can explain which dishes can be adjusted.
+            </p>
+        </section>
+
+        <!-- DESCRIPCIÓN DETALLADA DE LOS PLATOS -->
+        <section class="detalle-platos contenedor seccion">
+            <p class="etiqueta">04 / A CLOSER LOOK AT THE MENU</p>
+            <h2>Our dishes, one by one.</h2>
+
+            <p class="introduccion-carta">
+                We like taking a few ingredients and making
+                something memorable. Some dishes follow Japanese
+                traditions and others add our own touch.
+                Here is how we imagine preparing our signature plates.
+            </p>
+
+            <!-- TORO NIGIRI -->
+            <article class="plato-detalle">
+                <img src="../imagenes/carta/nigiri-toro-detalle.jpg"
+                     alt="Close-up of toro nigiri">
+
+                <div>
+                    <p class="etiqueta">SUSHI · COLD STARTER</p>
+                    <h3>Toro nigiri</h3>
+
+                    <p>
+                        Toro is a fatty cut of tuna known for
+                        its soft texture. We serve it over
+                        carefully seasoned sushi rice. The rice
+                        should be warm enough to feel fresh
+                        without changing the texture of the fish.
+                    </p>
+
+                    <p>
+                        Our chef finishes each piece with a light
+                        brush of soy sauce. Small details, such
+                        as cutting the tuna properly and preparing
+                        the rice, make a big difference.
+                    </p>
+
+                    <p class="alergenos-plato">
+                        ALLERGENS: Fish · Soy · Possible wheat in soy sauce
+                    </p>
+                </div>
+            </article>
+
+            <!-- SALMON SASHIMI -->
+            <article class="plato-detalle">
+                <img src="../imagenes/carta/sashimi-salmon-detalle.jpg"
+                     alt="Close-up of salmon sashimi">
+
+                <div>
+                    <p class="etiqueta">FRESH FISH · LIGHT COURSE</p>
+                    <h3>Salmon sashimi</h3>
+
+                    <p>
+                        Sashimi lets guests enjoy the flavour and
+                        texture of fresh fish. Our version uses
+                        salmon served cold with Japanese radish
+                        and ponzu. The citrus adds freshness
+                        without hiding the flavour.
+                    </p>
+
+                    <p>
+                        We prepare the slices just before serving
+                        and arrange them with a simple garnish.
+                        This is a lighter course that works well
+                        between stronger dishes.
+                    </p>
+
+                    <p class="alergenos-plato">
+                        ALLERGENS: Fish · Soy · Wheat in ponzu
+                    </p>
+                </div>
+            </article>
+
+            <!-- WAGYU TATAKI -->
+            <article class="plato-detalle">
+                <img src="../imagenes/carta/tataki-wagyu-detalle.jpg"
+                     alt="Close-up of wagyu tataki">
+
+                <div>
+                    <p class="etiqueta">WARM DISH · SEARED BEEF</p>
+                    <h3>Wagyu tataki</h3>
+
+                    <p>
+                        Wagyu is known for its marbling and
+                        tender texture. With tataki, the chef
+                        sears the outside quickly while keeping
+                        the centre tender. We serve thin slices
+                        with sesame and a light soy dressing.
+                    </p>
+
+                    <p>
+                        This dish has a deeper flavour than the
+                        fish courses. We keep the presentation
+                        simple so the meat remains the centre
+                        of attention.
+                    </p>
+
+                    <p class="alergenos-plato">
+                        ALLERGENS: Soy · Sesame · Possible wheat in dressing
+                    </p>
+                </div>
+            </article>
+
+            <!-- MISO BLACK COD -->
+            <article class="plato-detalle">
+                <img src="../imagenes/carta/bacalao-miso-detalle.jpg"
+                     alt="Close-up of miso black cod">
+
+                <div>
+                    <p class="etiqueta">HOT DISH · SLOW-ROASTED FISH</p>
+                    <h3>Miso black cod</h3>
+
+                    <p>
+                        We leave black cod in a miso-based marinade
+                        before roasting it until tender. The miso
+                        gives the dish a slightly sweet, savoury
+                        flavour and the outside becomes gently caramelised.
+                    </p>
+
+                    <p>
+                        We imagine serving it with seasonal vegetables
+                        on a simple ceramic plate. This dish shows
+                        how patient preparation can create a
+                        memorable flavour.
+                    </p>
+
+                    <p class="alergenos-plato">
+                        ALLERGENS: Fish · Soy · Check marinade ingredients
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <!-- COMPARACIÓN DE LOS MENÚS DEGUSTACIÓN -->
+        <section class="cena-completa contenedor seccion">
+            <p class="etiqueta">05 / A COMPLETE DINNER</p>
+            <h2>Choosing your tasting experience.</h2>
+
+            <p class="introduccion-carta">
+                A tasting menu lets guests leave the choice
+                to the kitchen. The courses arrive one after
+                another, giving the meal a rhythm and allowing
+                everyone to try different flavours.
+            </p>
+
+            <div class="comparacion-cuadricula">
+                <article>
+                    <h3>Essence · five courses</h3>
+                    <p>
+                        Our shorter tasting menu starts with a
+                        seasonal appetiser, followed by tuna
+                        nigiri and salmon sashimi. Miso black
+                        cod is the warm course and a matcha
+                        dessert completes the dinner.
+                        It is a good introduction to Japanese fine dining.
+                    </p>
+                    <p><strong>65 € per person.</strong></p>
+                </article>
+
+                <article>
+                    <h3>Gran Omakase · nine courses</h3>
+                    <p>
+                        The longer experience includes more variety:
+                        seasonal sashimi, nigiri, wagyu, miso cod,
+                        dashi broth and rice. The meal finishes
+                        with matcha dessert. We imagine the nine
+                        courses being served over a relaxed evening.
+                    </p>
+                    <p><strong>110 € per person.</strong></p>
+                </article>
+            </div>
+        </section>
+
+        <!-- INFORMACIÓN SOBRE INGREDIENTES Y ALERGIAS -->
+        <section class="alergias contenedor seccion" id="alergenos">
+            <p class="etiqueta">06 / INGREDIENTS & ALLERGIES</p>
+            <h2>Please tell us what you need.</h2>
+
+            <p>
+                Some dishes contain fish, soy, sesame or wheat.
+                Sauces and garnishes may contain additional ingredients.
+                If you have an allergy, please mention it when
+                booking and speak with the team before ordering.
+            </p>
+
+            <p>
+                Vegetarian options and changes to tasting menus
+                depend on the ingredients available that day.
+                The allergen notes on this student project are
+                illustrative, not a certified allergen guide.
+            </p>
+        </section>
+
+        <!-- SEIS PLATOS ADICIONALES -->
+        <section class="mas-platos contenedor seccion">
+            <p class="etiqueta">07 / MORE DISHES FROM THE KITCHEN</p>
+            <h2>A few more things to try.</h2>
+
+            <p class="introduccion-carta">
+                Alongside our signature selection, we offer
+                several dishes to share, lighter options,
+                warm meals and a dessert.
+            </p>
+
+            <div class="mas-platos-cuadricula">
+
+               <!-- EBI TEMPURA -->
+                <article class="plato-extra">
+                    <div class="plato-extra-cabecera">
+                        <span>01</span>
+                        <h3>Ebi tempura</h3>
+                        <p class="etiqueta">HOT STARTER</p>
+                    </div>
+
+                    <div class="plato-extra-interior">
+                        <img src="../imagenes/carta/tempura-gambas.jpg"
+                            alt="Japanese prawn tempura">
+
+                        <div class="plato-extra-texto">
+                            <p>
+                                Fresh prawns in a light, crispy batter,
+                                served with a warm dipping sauce,
+                                lemon and grated daikon.
+                            </p>
+
+                            <p>
+                                We prepare the tempura just before serving
+                                so the coating stays crunchy and the prawns
+                                remain tender.
+                            </p>
+
+                            <p>
+                                The dish also includes seasonal vegetable
+                                tempura. The vegetables bring different
+                                textures and make it a good starter
+                                to share with friends.
+                            </p>
+
+                            <p>
+                                We recommend enjoying this dish while it is still hot.
+                                The contrast between the crispy batter, tender prawns
+                                and warm dipping sauce is an important part of the experience.
+                            </p>
+                        </div>
+                    </div>
+
+                    <p class="alergenos-plato">
+                        ALLERGENS: Crustaceans · Wheat · Egg · Soy
+                    </p>
+                </article>
+
+                <!-- VEGETABLE GYOZA -->
+                <article class="plato-extra">
+                    <div class="plato-extra-cabecera">
+                        <span>02</span>
+                        <h3>Vegetable gyoza</h3>
+                        <p class="etiqueta">SMALL PLATE</p>
+                    </div>
+
+                    <div class="plato-extra-interior">
+                        <img src="../imagenes/carta/gyozas-verduras.jpg"
+                            alt="Japanese vegetable gyoza">
+
+                        <div class="plato-extra-texto">
+                            <p>
+                                Hand-folded dumplings filled with cabbage,
+                                mushrooms, spring onion and ginger.
+                            </p>
+
+                            <p>
+                                We pan-fry the gyoza until the base turns
+                                golden, then steam them to keep the
+                                filling soft and juicy.
+                            </p>
+
+                            <p>
+                                The vegetables change depending on the
+                                season. We serve the dumplings with a
+                                soy and citrus dipping sauce that adds
+                                a fresh flavour to every bite.
+                            </p>
+
+                            <p>
+                                These dumplings are a good choice for sharing at the
+                                beginning of the meal. They also work well alongside
+                                a bowl of rice or another light Japanese starter.
+                            </p>
+                        </div>
+                    </div>
+
+                    <p class="alergenos-plato">
+                        ALLERGENS: Wheat · Soy · Possible sesame
+                    </p>
+                </article>
+
+                <!-- UNAGI DON -->
+                <article class="plato-extra">
+                    <div class="plato-extra-cabecera">
+                        <span>03</span>
+                        <h3>Unagi don</h3>
+                        <p class="etiqueta">RICE DISH</p>
+                    </div>
+
+                    <div class="plato-extra-interior">
+                        <img src="../imagenes/carta/unagi-don.jpg"
+                            alt="Grilled eel over Japanese rice">
+
+                        <div class="plato-extra-texto">
+                            <p>
+                                Grilled eel glazed with a sweet and
+                                savoury tare sauce, served over warm
+                                Japanese rice.
+                            </p>
+
+                            <p>
+                                We grill the eel carefully so the
+                                outside develops a light caramelised
+                                finish while the inside stays tender.
+                            </p>
+
+                            <p>
+                                Pickled vegetables accompany the rice
+                                and balance the richness of the sauce.
+                                This is a satisfying choice for guests
+                                who prefer a complete main dish.
+                            </p>
+
+                            <p>
+                                For a balanced bite, we recommend combining a little
+                                eel, rice and pickled vegetable. Each ingredient adds
+                                a different texture, making the dish both rich
+                                and refreshing.
+                            </p>
+                        </div>
+                    </div>
+
+                    <p class="alergenos-plato">
+                        ALLERGENS: Fish · Soy · Possible wheat
+                    </p>
+                </article>
+
+                <!-- MISO RAMEN -->
+                <article class="plato-extra">
+                    <div class="plato-extra-cabecera">
+                        <span>04</span>
+                        <h3>Miso ramen</h3>
+                        <p class="etiqueta">WARM NOODLES</p>
+                    </div>
+
+                    <div class="plato-extra-interior">
+                        <img src="../imagenes/carta/ramen-miso.jpg"
+                            alt="Miso ramen with noodles and egg">
+
+                        <div class="plato-extra-texto">
+                            <p>
+                                A savoury miso broth served with noodles,
+                                mushrooms, spring onion, seasonal greens
+                                and a soft-boiled egg.
+                            </p>
+
+                            <p>
+                                We prepare the broth in small batches
+                                and combine it with the noodles just
+                                before serving to preserve their texture.
+                            </p>
+
+                            <p>
+                                The mushrooms add depth to the soup,
+                                while the vegetables make it lighter.
+                                Vegetable-based alternatives may be
+                                available depending on the day.
+                            </p>
+
+                            <p>
+                                This is a comforting option for colder evenings.
+                                The warm broth, noodles and vegetables make it
+                                a filling dish that can be enjoyed as a complete
+                                meal on its own.
+                            </p>
+                        </div>
+                    </div>
+
+                    <p class="alergenos-plato">
+                        ALLERGENS: Wheat · Soy · Egg · Possible sesame
+                    </p>
+                </article>
+
+                <!-- CHICKEN YAKITORI -->
+                <article class="plato-extra">
+                    <div class="plato-extra-cabecera">
+                        <span>05</span>
+                        <h3>Chicken yakitori</h3>
+                        <p class="etiqueta">GRILLED SPECIALITY</p>
+                    </div>
+
+                    <div class="plato-extra-interior">
+                        <img src="../imagenes/carta/yakitori-pollo.jpg"
+                            alt="Japanese chicken yakitori skewers">
+
+                        <div class="plato-extra-texto">
+                            <p>
+                                Chicken skewers grilled over high heat
+                                and brushed with sweet-savoury tare.
+                                We serve them with spring onion and
+                                Japanese pepper.
+                            </p>
+
+                            <p>
+                                The glaze gives the chicken a rich
+                                flavour, while grilling creates a
+                                lightly caramelised surface.
+                            </p>
+
+                            <p>
+                                We cook the skewers in small batches
+                                and serve them hot. They are easy
+                                to share and work well alongside
+                                other small dishes.
+                            </p>
+
+                            <p>
+                                The skewers pair well with steamed rice or grilled
+                                vegetables. They are also a practical choice for
+                                guests who prefer ordering several small dishes
+                                and sharing them at the table.
+                            </p>
+                        </div>
+                    </div>
+
+                    <p class="alergenos-plato">
+                        ALLERGENS: Soy · Possible wheat in sauce
+                    </p>
+                </article>
+
+                <!-- MATCHA TIRAMISU -->
+                <article class="plato-extra">
+                    <div class="plato-extra-cabecera">
+                        <span>06</span>
+                        <h3>Matcha tiramisu</h3>
+                        <p class="etiqueta">DESSERT</p>
+                    </div>
+
+                    <div class="plato-extra-interior">
+                        <img src="../imagenes/carta/tiramisu-matcha.jpg"
+                            alt="Matcha tiramisu dessert">
+
+                        <div class="plato-extra-texto">
+                            <p>
+                                A soft dessert with layers of cream,
+                                sponge and Japanese matcha tea.
+                                It keeps the texture of tiramisu
+                                but replaces coffee with green tea.
+                            </p>
+
+                            <p>
+                                We prepare the dessert before service
+                                so the layers can settle and develop
+                                a smooth, creamy texture.
+                            </p>
+
+                            <p>
+                                Before serving, we finish it with
+                                a light dusting of matcha powder.
+                                Its slightly bitter flavour balances
+                                the sweetness of the cream.
+                            </p>
+
+                            <p>
+                                We recommend this dessert after a rich main course.
+                                The gentle bitterness of the matcha balances the
+                                sweetness of the cream and gives the final course
+                                a refreshing finish.
+                            </p>
+                        </div>
+                    </div>
+
+                    <p class="alergenos-plato">
+                        ALLERGENS: Milk · Eggs · Wheat
+                    </p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+        <div class="contenedor pie-columnas">
+
+            <div>
+                <a href="index.html" class="marca">
+                    <img src="../imagenes/comunes/bola-logo.png"
+                         alt="" class="logo-bola">
+                    <span class="marca-nombre">BALLDRAGON</span>
+                </a>
+                <p>Japanese dining inspired by Dragon Ball.</p>
+            </div>
+
+            <div>
+                <p class="etiqueta">EXPLORE</p>
+
+                <nav class="enlaces-pie">
+                    <a href="index.html">Home</a>
+                    <a href="equipo.html">The Team</a>
+                    <a href="carta.html">Menu</a>
+                    <a href="contacto.html">Contact</a>
+                </nav>
+            </div>
+
+            <div>
+                <p class="etiqueta">PLAN YOUR VISIT</p>
+                <p>Granada, Spain · Tuesday - Sunday</p>
+
+                <a href="contacto.html#reservas"
+                   class="boton boton-rojo">RESERVE</a>
+            </div>
+        </div>
+
+        <div class="contenedor pie-final">
+            <small>© 2026 BALLDRAGON</small>
+            <small>FICTIONAL RESTAURANT · STUDENT PROJECT</small>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,369 @@
+/* Comparto las fuentes, colores y elementos generales */
+@import url("style.css");
+
+/* FORMULARIO DE RESERVAS */
+.reservas {
+
+    .reserva-contenido {
+        display: grid;
+
+        /* Dejo más espacio al formulario que al panel informativo */
+        grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+        align-items: start;
+        gap: clamp(2rem, 4vw, 5rem);
+        margin-top: 3rem;
+    }
+
+    .campos-reserva {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+
+    .campo-completo {
+        grid-column: 1 / -1; /* Ocupo las dos columnas */
+    }
+
+    .formulario-final {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-top: 2rem;
+
+        p {
+            font-size: .8rem;
+        }
+    }
+
+    .informacion-reserva {
+        padding: clamp(2rem, 3vw, 3rem);
+        background-color: var(--marron);
+        color: var(--crema);
+        border-radius: 6px;
+
+        h3 {
+            font-size: clamp(2.5rem, 3vw, 3.5rem);
+            margin-bottom: 2rem;
+        }
+
+        > div {
+            margin-bottom: 2rem;
+        }
+
+        .etiqueta {
+            color: var(--dorado);
+        }
+
+        p:not(.etiqueta) {
+            font-size: .95rem;
+        }
+    }
+}
+
+/* CAMPOS COMPARTIDOS POR LOS DOS FORMULARIOS */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: .7rem;
+
+    label {
+        font-size: .9rem;
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100%;
+        padding: 1rem;
+        border: 1px solid var(--dorado);
+        border-radius: 4px;
+        background-color: var(--crema);
+        color: var(--texto);
+        font-family: 'Inter', sans-serif;
+        font-size: .9rem;
+    }
+
+    /* Marco el campo que estoy utilizando */
+    input:focus,
+    select:focus,
+    textarea:focus {
+        outline: 1px solid var(--rojo);
+    }
+
+    textarea {
+        resize: vertical; /* amplio el campo de mensaje verticalmente*/
+    }
+}
+
+button {
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+}
+
+/* FORMULARIO DE CONTACTO */
+.mensaje {
+
+    .mensaje-contenido {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        gap: clamp(3rem, 6vw, 7rem);
+    }
+
+    .formulario-mensaje {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+
+        .boton {
+            align-self: flex-start;
+        }
+
+        .aviso-demostracion {
+            font-size: .8rem;
+            margin: 0;
+        }
+    }
+}
+
+/* OPINIONES DE LOS CLIENTES */
+.opiniones {
+
+    .opiniones-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
+
+        article {
+            padding: clamp(1.5rem, 2vw, 2.5rem);
+            background-color: var(--crema-cabecera);
+            border: 1px solid var(--dorado);
+
+            .estrellas {
+                color: var(--rojo);
+                font-size: 1.5rem;
+                letter-spacing: 3px;
+            }
+
+            small {
+                display: block;
+                margin-top: 2rem;
+            }
+        }
+    }
+}
+
+/* MAPA ILUSTRATIVO */
+.ubicacion {
+
+    .mapa-ilustrativo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+
+        min-height: 390px;
+        margin-top: 3rem;
+        border: 1px solid var(--dorado);
+        border-radius: 6px;
+        background-color: var(--crema-cabecera);
+
+        /* Dibujo las calles utilizando líneas horizontales y verticales */
+        background-image:
+            linear-gradient(90deg, var(--dorado) 1px, transparent 1px),
+            linear-gradient(var(--dorado) 1px, transparent 1px);
+
+        background-size: 115px 75px;
+
+        .punto-mapa {
+            width: 22px;
+            height: 22px;
+            background-color: var(--rojo);
+            border-radius: 50%;
+        }
+
+        .texto-mapa {
+            padding: .8rem;
+            background-color: var(--crema-cabecera);
+            color: var(--marron);
+            font-size: .9rem;
+            font-weight: 600;
+        }
+    }
+
+    .nota-mapa {
+        margin-top: 1.5rem;
+        font-size: .85rem;
+    }
+}
+
+/* INFORMACIÓN PARA LA VISITA */
+.antes-visita {
+
+    p:not(.etiqueta) {
+        max-width: 1400px;
+        font-size: clamp(1rem, 1.2vw, 1.3rem);
+    }
+}
+
+/* PASOS PARA SOLICITAR UNA RESERVA */
+.como-reservar {
+
+    > p:not(.etiqueta) {
+        max-width: 1450px;
+        font-size: clamp(1rem, 1.2vw, 1.3rem);
+    }
+
+    .pasos-cuadricula {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+        margin-top: 4rem;
+
+        article {
+            padding: 2rem;
+            background-color: var(--crema-cabecera);
+            border: 1px solid var(--dorado);
+
+            span {
+                color: var(--rojo);
+                font-size: 1.3rem;
+            }
+
+            h3 {
+                font-size: clamp(1.8rem, 2.5vw, 2.6rem);
+                margin: 1.5rem 0;
+            }
+
+            p {
+                font-size: .95rem;
+            }
+        }
+    }
+}
+
+/* PREGUNTAS FRECUENTES */
+.preguntas {
+
+    .lista-preguntas {
+        margin-top: 3rem;
+    }
+
+    .pregunta {
+        display: grid;
+        grid-template-columns: 70px minmax(0, 1fr);
+        gap: 2rem;
+        padding: 2.5rem 0;
+        border-top: 1px solid var(--dorado);
+
+        span {
+            color: var(--rojo);
+            font-size: 1.3rem;
+        }
+
+        h3 {
+            font-size: clamp(2rem, 3vw, 3rem);
+            margin-bottom: 1.5rem;
+        }
+
+        p {
+            max-width: 1200px;
+            font-size: clamp(1rem, 1.2vw, 1.2rem);
+        }
+    }
+}
+
+/* CELEBRACIONES Y GRUPOS */
+.celebraciones {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch; /*Igualo la altura del texto con la foto y del bloque de texto*/
+
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+    padding: 0;
+    border: 1px solid var(--dorado);
+    border-radius: 6px;
+    overflow: hidden;
+
+    > img {
+        width: 100%;
+        height: auto; /* Evito recortar la fotografía del comedor */
+    }
+
+    .celebraciones-texto {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        /* Centro el contenido y mantengo el fondo a toda la altura */
+        padding: clamp(2rem, 4vw, 4rem);
+        background-color: var(--crema-cabecera);
+
+        h2 {
+            font-size: clamp(2.8rem, 4vw, 4.5rem);
+        }
+
+        .boton {
+            align-self: flex-start;
+            margin-top: 1.5rem;
+        }
+    }
+}
+
+/* TABLETS */
+@media (max-width: 1000px) {
+
+    .reservas .reserva-contenido,
+    .mensaje .mensaje-contenido,
+    .celebraciones {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .como-reservar .pasos-cuadricula {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MÓVILES */
+@media (max-width: 650px) {
+
+    .reservas {
+
+        .campos-reserva {
+            grid-template-columns: minmax(0, 1fr);
+        }
+
+        .campo-completo {
+            grid-column: auto;
+        }
+
+        .formulario-final {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+
+    .opiniones .opiniones-cuadricula,
+    .como-reservar .pasos-cuadricula {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .ubicacion .mapa-ilustrativo {
+        min-height: 280px;
+        padding: 1rem;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .preguntas .pregunta {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .celebraciones .celebraciones-texto {
+        padding: 2rem;
+    }
+}

@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | BallDragon</title>
+    <link rel="stylesheet" href="../CSS/contacto.css">
+    <script src="../menu.js" defer></script>
+</head>
+<body>
+
+    <!-- CABECERA -->
+    <header class="cabecera">
+        <div class="contenedor cabecera-interior">
+
+            <a href="index.html" class="marca">
+                <img src="../imagenes/comunes/bola-logo.png"
+                     alt="" class="logo-bola">
+
+                <span class="marca-nombre">
+                    BALLDRAGON
+                    <small>JAPANESE FINE DINING</small>
+                </span>
+            </a>
+
+            <nav class="menu-principal" id="primary-navigation">
+                <a href="index.html">HOME</a>
+                <a href="equipo.html">THE TEAM</a>
+                <a href="carta.html">MENU</a>
+                <a href="contacto.html">CONTACT</a>
+                <a href="contacto.html#reservas" class="boton-reserva">RESERVE</a>
+            </nav>
+
+            <button class="menu-toggle" id="nav-icon"
+                    aria-label="Open menu"
+                    aria-controls="primary-navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN -->
+        <section class="contacto-intro contenedor seccion hero-interior">
+            <p class="etiqueta">PLAN YOUR EVENING</p>
+            <h1>Reservations &amp; contact.</h1>
+
+            <p>
+                Choose how you'd like to dine, then request a table
+                or get in touch about a special occasion.
+            </p>
+
+            <p>
+                Tell us if you'd prefer a seat at the sushi counter
+                or a table in the dining room.
+            </p>
+        </section>
+
+        <!-- FORMULARIO DE RESERVAS -->
+        <section class="reservas contenedor seccion" id="reservas">
+            <p class="etiqueta">01 / TABLE RESERVATIONS</p>
+            <h2>Reserve a table.</h2>
+
+            <div class="reserva-contenido">
+
+                <!-- Este formulario representa una solicitud de reserva -->
+                <form class="formulario-reserva">
+
+                    <div class="campos-reserva">
+
+                        <div class="campo">
+                            <label for="nombre-reserva">Full name</label>
+                            <input type="text" id="nombre-reserva"
+                                   name="nombre"
+                                   placeholder="Enter your full name"
+                                   required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="correo-reserva">Email address</label>
+                            <input type="email" id="correo-reserva"
+                                   name="correo"
+                                   placeholder="you@example.com"
+                                   required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="fecha">Date</label>
+                            <input type="date" id="fecha"
+                                   name="fecha" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="hora">Time</label>
+                            <input type="time" id="hora"
+                                   name="hora" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="personas">Number of guests</label>
+                            <input type="number" id="personas"
+                                   name="personas" min="1"
+                                   value="2" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="telefono">Phone number</label>
+                            <input type="tel" id="telefono"
+                                   name="telefono"
+                                   placeholder="Your contact number">
+                        </div>
+
+                        <div class="campo">
+                            <label for="asiento">Seating preference</label>
+                            <select id="asiento" name="asiento">
+                                <option value="">No preference</option>
+                                <option value="counter">Sushi counter</option>
+                                <option value="dining">Dining room</option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="experiencia">Dining experience</label>
+                            <select id="experiencia" name="experiencia">
+                                <option value="">Choose your experience</option>
+                                <option value="carta">À la carte</option>
+                                <option value="essence">Essence</option>
+                                <option value="gran">Gran Omakase</option>
+                            </select>
+                        </div>
+
+                        <!-- Extiendo el campo de peticiones especiales para que ocupe las dos columnas del formulario -->
+                        <div class="campo campo-completo">
+                            <label for="peticiones">Special requests</label>
+                            <textarea id="peticiones" name="peticiones"
+                                      rows="4"
+                                      placeholder="Allergies, dietary requirements or a special occasion"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="formulario-final">
+                        <!-- Dejo este boton sin envio porque todavia no he conectado el formulario a un servicio -->
+                        <button type="button" class="boton boton-rojo">
+                            RESERVE 
+                        </button>
+
+                        
+                    </div>
+                </form>
+
+                <!-- INFORMACIÓN ANTES DE RESERVAR -->
+                <aside class="informacion-reserva">
+                    <h3>Before you reserve.</h3>
+
+                    <div>
+                        <p class="etiqueta">WHERE TO SIT</p>
+                        <p>
+                            At the sushi counter you can watch
+                            the chefs work. For a quieter evening,
+                            ask for a table in the dining room.
+                        </p>
+                    </div>
+
+                    <div>
+                        <p class="etiqueta">DAYS &amp; LOCATION</p>
+                        <p>Tuesday - Sunday · Granada, Spain</p>
+                    </div>
+
+                    <div>
+                        <p class="etiqueta">DIETARY REQUIREMENTS</p>
+                        <p>
+                            Tell us about allergies or dietary
+                            requirements when requesting your
+                            table so the kitchen can confirm
+                            what it can accommodate.
+                        </p>
+                    </div>
+
+                    <div>
+                        <p class="etiqueta">CELEBRATIONS &amp; GROUPS</p>
+                        <p>
+                            Let us know your group size and
+                            occasion so we can discuss seating
+                            and menu options.
+                        </p>
+                    </div>
+
+                    <a href="#mensaje" class="boton boton-borde">
+                        ASK ABOUT A GROUP
+                    </a>
+                </aside>
+            </div>
+        </section>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <section class="mensaje contenedor seccion" id="mensaje">
+            <div class="mensaje-contenido">
+
+                <div>
+                    <p class="etiqueta">02 / SEND US A MESSAGE</p>
+                    <h2>We're here to help.</h2>
+
+                    <p>
+                        BALLDRAGON · Legendary restaurant<br>
+                        Granada, Spain<br>
+                        Sample opening days: Tuesday to Sunday<br>
+                        contact@balldragon.example
+                    </p>
+                </div>
+
+                <form class="formulario-mensaje">
+
+                    <div class="campo">
+                        <label for="nombre-contacto">Name</label>
+                        <input type="text" id="nombre-contacto"
+                               name="nombre"
+                               placeholder="Your name" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="correo-contacto">Email address</label>
+                        <input type="email" id="correo-contacto"
+                               name="correo"
+                               placeholder="Your email" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="texto-contacto">Message</label>
+                        <textarea id="texto-contacto" name="mensaje"
+                                  rows="6"
+                                  placeholder="How can we help?" required></textarea>
+                    </div>
+
+                    <button type="button" class="boton boton-rojo">
+                        SEND MESSAGE
+                    </button>
+
+                    
+                </form>
+            </div>
+        </section>
+
+        <!-- OPINIONES FICTICIAS -->
+        <section class="opiniones contenedor seccion">
+            <p class="etiqueta">03 / GUEST REVIEWS</p>
+            <h2>Words from our guests.</h2>
+
+            <div class="opiniones-cuadricula">
+
+                <article>
+                    <p class="estrellas">★★★★★</p>
+                    <p>
+                        "The atmosphere felt peaceful, and the food
+                        was full of flavour without being too heavy.
+                        I especially enjoyed the nigiri and the warm
+                        welcome from the staff. It is the kind of
+                        evening you want to repeat."
+                    </p>
+                    <small>— Fighter review · Elena</small>
+                </article>
+
+                <article>
+                    <p class="estrellas">★★★★★</p>
+                    <p>
+                        "We chose the longer tasting menu and enjoyed
+                        trying different things. The staff explained
+                        the dishes clearly and did not rush us.
+                        Everything felt considered, from the first
+                        course to the matcha dessert."
+                    </p>
+                    <small>— Fighter review · Daniel</small>
+                </article>
+            </div>
+        </section>
+
+        <!-- UBICACIÓN ILUSTRATIVA -->
+        <section class="ubicacion contenedor seccion">
+            <p class="etiqueta">04 / LOCATION</p>
+            <h2>Find us in Granada.</h2>
+
+            <!-- represento la ubicacion de forma ilustrativa -->
+            <div class="mapa-ilustrativo">
+                <span class="punto-mapa"></span>
+                <span class="texto-mapa">
+                    GRANADA · ILLUSTRATIVE LOCATION
+                </span>
+            </div>
+
+            <p class="nota-mapa">
+                Illustrative city map only. BALLDRAGON is a
+                Ultra restaurant, realms for dragons.
+            </p>
+        </section>
+
+        <!-- INFORMACIÓN PARA LOS CLIENTES -->
+        <section class="antes-visita contenedor seccion">
+            <p class="etiqueta">05 / BEFORE YOUR VISIT</p>
+            <h2>A few things worth knowing.</h2>
+
+            <p>
+                A reservation helps us prepare your table and
+                organise the evening. If you are celebrating
+                something or need a change to the menu, you can
+                leave a note in the form. This information is part
+                of a restaurant website for a class project.
+            </p>
+        </section>
+
+        <!-- PASOS DE UNA RESERVA -->
+        <section class="como-reservar contenedor seccion">
+            <p class="etiqueta">06 / HOW RESERVATIONS WORK</p>
+            <h2>Planning a good evening.</h2>
+
+            <p>
+                We wanted the booking process at BALLDRAGON to
+                feel simple. Guests can choose a date, a time and
+                the number of people. The form also asks for
+                contact details and offers space for allergies,
+                celebrations or seating preferences.
+            </p>
+
+            <p>
+                This is an academic design, so sending the form
+                does not create a real reservation. At a real
+                restaurant, the team would check availability
+                and confirm the request by email or phone.
+            </p>
+
+            <div class="pasos-cuadricula">
+                <article>
+                    <span>01</span>
+                    <h3>CHOOSE A DATE</h3>
+                    <p>
+                        Choose the day you would like to visit.
+                        Some evenings may be busier than others.
+                    </p>
+                </article>
+
+                <article>
+                    <span>02</span>
+                    <h3>TELL US THE DETAILS</h3>
+                    <p>
+                        Enter the number of guests and mention
+                        any dietary or seating preferences.
+                    </p>
+                </article>
+
+                <article>
+                    <span>03</span>
+                    <h3>WAIT FOR CONFIRMATION</h3>
+                    <p>
+                        A real restaurant would check availability
+                        before confirming the booking.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <section class="preguntas contenedor seccion">
+            <p class="etiqueta">07 / COMMON QUESTIONS</p>
+            <h2>A few things people usually ask.</h2>
+
+            <div class="lista-preguntas">
+
+                <article class="pregunta">
+                    <span>01</span>
+                    <div>
+                        <h3>Do I need to reserve a table?</h3>
+                        <p>
+                            We recommend booking in advance,
+                            especially for dinner or larger groups.
+                            Our fictional restaurant has a limited
+                            number of tables, although walk-in guests
+                            could be welcomed when there is space.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="pregunta">
+                    <span>02</span>
+                    <div>
+                        <h3>Can I mention allergies or food preferences?</h3>
+                        <p>
+                            Yes. Use the special requests field
+                            to explain allergies or ingredients
+                            you cannot eat. At a real restaurant,
+                            the team would confirm what can be
+                            safely prepared.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="pregunta">
+                    <span>03</span>
+                    <div>
+                        <h3>How long does a tasting menu take?</h3>
+                        <p>
+                            Essence is the shorter experience.
+                            Gran Omakase has nine courses and
+                            takes longer. We have not set an exact
+                            duration because it depends on service
+                            and the pace of each table.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="pregunta">
+                    <span>04</span>
+                    <div>
+                        <h3>Is the restaurant suitable for special occasions?</h3>
+                        <p>
+                            We imagine guests celebrating birthdays,
+                            anniversaries and dinners with friends.
+                            The booking form includes space to
+                            explain the occasion.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="pregunta">
+                    <span>05</span>
+                    <div>
+                        <h3>Can I contact the team before visiting?</h3>
+                        <p>
+                            You can use the contact form to write
+                            a question about our fictional menu
+                            or restaurant. The email address
+                            shown here is only an example.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="pregunta">
+                    <span>06</span>
+                    <div>
+                        <h3>Where exactly is BALLDRAGON located?</h3>
+                        <p>
+                            BALLDRAGON is a restaurant
+                            set in Granada for this class project.
+                            The map is illustrative and 
+                            represent an actual realms of gods.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CELEBRACIONES Y GRUPOS -->
+        <section class="celebraciones contenedor seccion">
+
+            <img src="../imagenes/contacto/mesa-celebraciones.jpg"
+                 alt="Warm Japanese dining room prepared for guests">
+
+            <div class="celebraciones-texto">
+                <p class="etiqueta">GROUPS &amp; CELEBRATIONS</p>
+                <h2>An evening together.</h2>
+
+                <p>
+                    A quiet table, a few dishes to share and time
+                    to enjoy them. Tell us if you're planning a
+                    birthday, an anniversary or dinner with friends.
+                </p>
+
+                <p>
+                    Include your preferred date, group size,
+                    dietary needs and any tasting menu you'd like
+                    to try. We can discuss seating and courses
+                    around your plans.
+                </p>
+
+                <a href="#mensaje" class="boton boton-rojo">
+                    ENQUIRE ABOUT A GROUP
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+        <div class="contenedor pie-columnas">
+
+            <div>
+                <a href="index.html" class="marca">
+                    <img src="../imagenes/comunes/bola-logo.png"
+                         alt="" class="logo-bola">
+
+                    <span class="marca-nombre">BALLDRAGON</span>
+                </a>
+                <p>Japanese dining inspired by Dragon Ball.</p>
+            </div>
+
+            <div>
+                <p class="etiqueta">EXPLORE</p>
+
+                <nav class="enlaces-pie">
+                    <a href="index.html">Home</a>
+                    <a href="equipo.html">The Team</a>
+                    <a href="carta.html">Menu</a>
+                    <a href="contacto.html">Contact</a>
+                </nav>
+            </div>
+
+            <div>
+                <p class="etiqueta">PLAN YOUR VISIT</p>
+                <p>Granada, Spain · Tuesday–Sunday</p>
+
+                <a href="contacto.html#reservas"
+                   class="boton boton-rojo">RESERVE</a>
+            </div>
+        </div>
+
+        <div class="contenedor pie-final">
+            <small>© 2026 BALLDRAGON</small>
+            
+        </div>
+    </footer>
+
+</body>
+</html>
